@@ -1,0 +1,13 @@
+// Mock轮播图数据 - 10条
+export const mockBanners = [
+  { id: 1, title: '欢迎来到博客', description: '探索技术与生活的无限可能', image: 'https://picsum.photos/1200/400?random=1', url: '/', target: '_self', sort: 1, start_time: '2024-01-01 00:00:00', end_time: '2099-12-31 23:59:59', create_time: '2024-01-01 00:00:00' },
+  { id: 2, title: '技术分享专栏', description: '深入浅出前端开发技术', image: 'https://picsum.photos/1200/400?random=2', url: '/category/1', target: '_self', sort: 2, start_time: '2024-01-01 00:00:00', end_time: '2099-12-31 23:59:59', create_time: '2024-01-15 00:00:00' },
+  { id: 3, title: 'AI 专题', description: '探索人工智能的无限可能', image: 'https://picsum.photos/1200/400?random=3', url: '/category/5', target: '_self', sort: 3, start_time: '2024-02-01 00:00:00', end_time: '2099-12-31 23:59:59', create_time: '2024-02-01 00:00:00' },
+  { id: 4, title: '生活随笔', description: '记录日常生活的美好瞬间', image: 'https://picsum.photos/1200/400?random=4', url: '/category/2', target: '_self', sort: 4, start_time: '2024-03-01 00:00:00', end_time: '2099-12-31 23:59:59', create_time: '2024-03-01 00:00:00' },
+  { id: 5, title: '开源项目推荐', description: '精选优质开源项目', image: 'https://picsum.photos/1200/400?random=5', url: '/links', target: '_self', sort: 5, start_time: '2024-04-01 00:00:00', end_time: '2099-12-31 23:59:59', create_time: '2024-04-01 00:00:00' },
+  { id: 6, title: '年度精选', description: '最受读者欢迎的文章合集', image: 'https://picsum.photos/1200/400?random=6', url: '/archives', target: '_self', sort: 6, start_time: '2024-05-01 00:00:00', end_time: '2099-12-31 23:59:59', create_time: '2024-05-01 00:00:00' },
+  { id: 7, title: '新手入门', description: '从零开始的编程之旅', image: 'https://picsum.photos/1200/400?random=7', url: '/tags', target: '_self', sort: 7, start_time: '2024-06-01 00:00:00', end_time: '2099-12-31 23:59:59', create_time: '2024-06-01 00:00:00' },
+  { id: 8, title: '后端架构', description: '构建可靠的后端服务', image: 'https://picsum.photos/1200/400?random=8', url: '/category/4', target: '_self', sort: 8, start_time: '2024-07-01 00:00:00', end_time: '2099-12-31 23:59:59', create_time: '2024-07-01 00:00:00' },
+  { id: 9, title: '运维部署', description: 'Docker & K8s 实战指南', image: 'https://picsum.photos/1200/400?random=9', url: '/search?keyword=Docker', target: '_self', sort: 9, start_time: '2024-08-01 00:00:00', end_time: '2099-12-31 23:59:59', create_time: '2024-08-01 00:00:00' },
+  { id: 10, title: '社区交流', description: '加入我们的技术交流群', image: 'https://picsum.photos/1200/400?random=10', url: '/messages', target: '_self', sort: 10, start_time: '2024-09-01 00:00:00', end_time: '2099-12-31 23:59:59', create_time: '2024-09-01 00:00:00' }
+]
